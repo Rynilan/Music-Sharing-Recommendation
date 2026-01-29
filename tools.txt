@@ -1,0 +1,7 @@
+https://kaggle.com
+curl -L -o ~/Downloads/spotify-music-dataset.zip\
+  https://www.kaggle.com/api/v1/datasets/download/solomonameh/spotify-music-dataset
+
+https://json-generator.com
+
+https://merge-csv.com
